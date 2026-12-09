@@ -96,11 +96,7 @@
                 </div>
             </div>
 
-            <div class="cta-buttons">
-                <a href="#pedir" class="btn">
-                    <i class="fas fa-gift"></i> Armar mi Gift Card
-                </a>
-            </div>
+          
         </section>
 
         <!-- Sección presentación -->
@@ -170,94 +166,7 @@
                 </li>
             </ul>
         </section>
-
-        <!-- Sección pedido (formulario + vista previa) -->
-        <section id="pedir" class="content-box no-lift" aria-label="Arma tu Gift Card">
-            <h2 class="section-title">Arma tu Gift Card</h2>
-            <p>Elige el tipo y el monto, mira cómo queda y envía tu pedido por WhatsApp. Enviar el pedido no cobra nada: te respondemos para coordinar el pago y, una vez confirmado, te entregamos tu Gift Card con su código.</p>
-
-            <noscript>
-                <p>Para armar tu Gift Card en línea necesitas activar JavaScript. También puedes escribirnos directamente por WhatsApp.</p>
-            </noscript>
-
-            <div class="gift-builder">
-                <form id="giftForm" class="gift-form" novalidate>
-                    <fieldset class="form-group">
-                        <legend class="field-label">Tipo de Gift Card</legend>
-                        <div class="type-options">
-                            <label class="type-option">
-                                <input type="radio" name="tipo" value="Tattoo" checked>
-                                <span class="type-card"><i class="fas fa-pen-nib"></i> Tattoo</span>
-                            </label>
-                            <label class="type-option">
-                                <input type="radio" name="tipo" value="Piercing">
-                                <span class="type-card"><i class="fas fa-gem"></i> Piercing</span>
-                            </label>
-                        </div>
-                    </fieldset>
-
-                    <div class="form-group">
-                        <label class="field-label" for="monto">Monto (en pesos)</label>
-                        <div class="chips" id="montoChips" role="group" aria-label="Montos sugeridos"></div>
-                        <input type="text" id="monto" name="monto" inputmode="numeric" autocomplete="off" placeholder="Ej: 30.000" aria-describedby="montoAyuda montoError">
-                        <small id="montoAyuda" class="field-help"></small>
-                        <small id="montoError" class="field-error" role="alert"></small>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="field-label" for="destinatario">Para (quien recibe la Gift Card)</label>
-                        <input type="text" id="destinatario" name="destinatario" maxlength="40" autocomplete="off" placeholder="Nombre de quien recibe" aria-describedby="destinatarioError">
-                        <small id="destinatarioError" class="field-error" role="alert"></small>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="field-label" for="comprador">De parte de (tu nombre)</label>
-                        <input type="text" id="comprador" name="comprador" maxlength="40" autocomplete="name" placeholder="Tu nombre" aria-describedby="compradorError">
-                        <small id="compradorError" class="field-error" role="alert"></small>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="field-label" for="mensaje">Mensaje (opcional) <span id="mensajeContador" class="char-count">0/100</span></label>
-                        <textarea id="mensaje" name="mensaje" rows="3" placeholder="Ej: Feliz cumpleaños, ¡elige tu diseño con calma!"></textarea>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="check-label" for="acepto">
-                            <input type="checkbox" id="acepto" name="acepto" aria-describedby="aceptoError">
-                            <span>Leí y acepto las <a href="#condiciones">condiciones de la Gift Card</a> (vigencia, uso personal, agendamiento obligatorio y no reembolsable).</span>
-                        </label>
-                        <small id="aceptoError" class="field-error" role="alert"></small>
-                    </div>
-
-                    <button type="submit" class="btn" id="enviarPedido">
-                        <i class="fab fa-whatsapp"></i> Enviar pedido por WhatsApp
-                    </button>
-                    <div id="pedidoEstado" class="form-status" aria-live="polite"></div>
-                </form>
-
-                <div class="gift-preview">
-                    <p class="preview-label">Vista previa</p>
-                    <div id="previewCard"></div>
-                    <p class="preview-note">El código único se asigna cuando el estudio confirma tu pago.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sección verificador de código -->
-        <section id="verificar" class="content-box no-lift" aria-label="Verifica tu Gift Card">
-            <h2 class="section-title">Verifica tu Gift Card</h2>
-            <p>Ingresa el código de tu Gift Card para revisar si está vigente y cuándo vence. Recuerda que para canjearla debes agendar previamente por cualquiera de nuestras redes sociales.</p>
-
-            <form id="verifyForm" class="verify-form" novalidate>
-                <label for="codigoInput" class="sr-only">Código de la Gift Card</label>
-                <input type="text" id="codigoInput" name="codigo" placeholder="KN-XXXXX-XXXXX" maxlength="14" autocomplete="off" autocapitalize="characters" spellcheck="false">
-                <button type="submit" class="btn" id="verificarBtn">
-                    <i class="fas fa-search"></i> Verificar
-                </button>
-            </form>
-            <div id="verifyResult" class="verify-result" aria-live="polite"></div>
-        </section>
-
+        
         <!-- Sección horarios -->
         <section id="horarios" class="content-box" aria-label="Horarios de atención y consultas en Kuro Neko Tattoo">
             <h2 class="section-title">Horarios de atención y consultas en Kuro Neko Tattoo</h2>
@@ -317,7 +226,7 @@
                     <h3>Síguenos</h3>
                     <div class="social-links">
                         <a href="https://www.instagram.com/kuro.neko.tattoo/" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@KURONEKOTATTOOESTUDIO" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
                         <a href="https://api.whatsapp.com/send/?phone=56954165536&text=Hola%20Kuro%20Neko%20Tattoo%20y%20Piercing%20quiero%20más%20información%20sobre%20tus%20servicios&type=phone_number&app_absent=0" target="_blank"><i class="fab fa-whatsapp"></i></a>
                         <a href="https://www.tiktok.com/@kuro.neko.tattoo" target="_blank"><i class="fab fa-tiktok"></i></a>
                     </div>

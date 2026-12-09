@@ -10,7 +10,7 @@
     const CONFIG = {
         // Enlace al canal de YouTube, por ejemplo 'https://www.youtube.com/@canal'.
         // Si lo dejas vacío, el botón "Ver canal en YouTube" no se muestra.
-        CHANNEL_URL: '',
+        CHANNEL_URL: 'https://www.youtube.com/@KURONEKOTATTOOESTUDIO',
 
         EMPTY_ALL: 'Estamos preparando los primeros videos de Kuro Neko TV. Mientras tanto, puedes ver nuestro trabajo en Instagram y TikTok.',
         EMPTY_CATEGORY: 'Aún no hay videos en esta categoría.'
