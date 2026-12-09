@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /files/
+Disallow: /GiftCards-AppsScript.gs
+
+Sitemap: https://kuroneko.cl/sitemap.xml

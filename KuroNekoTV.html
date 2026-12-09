@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuro Neko TV: videos de tatuajes y piercing en San Felipe</title>
+    <meta name="description" content="Kuro Neko TV: videos de sesiones, cover up, piercing con titanio, bioseguridad y consejos antes y después de tu cita, en nuestro estudio de Prat 15, San Felipe.">
+    <meta name="keywords" content="Kuro Neko TV, videos tatuajes San Felipe, canal YouTube Kuro Neko Tattoo, videos estudio de tatuajes San Felipe, videos piercing San Felipe, procesos de tatuaje San Felipe, video cover up tatuaje, antes y después cover up San Felipe, video microdermal San Felipe, video surface piercing, bioseguridad tatuajes y piercing, piercing titanio San Felipe, parche dermofilm cuidados, Kuro Neko Tattoo Prat 15 San Felipe, estudio de tatuajes Prat 15">
+    <meta name="author" content="Kuro Neko Tattoo & Piercing">
+    <link rel="icon" href="/img/LOGOTRU2.jpg" type="image/png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="KuroNekoTV.css">
+
+    <!-- Datos estructurados para buscadores (KuroNekoTV.js agrega los de cada video que tenga data-date) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TattooParlor",
+      "name": "Kuro Neko Tattoo y Piercing",
+      "telephone": "+56954165536",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Prat 15",
+        "addressLocality": "San Felipe",
+        "addressCountry": "CL"
+      },
+      "sameAs": [
+        "https://www.instagram.com/kuro.neko.tattoo/",
+        "https://www.tiktok.com/@kuro.neko.tattoo"
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ===== BOTÓN VOLVER ARRIBA ===== -->
+    <a href="#kuro-neko-tv" class="back-to-top" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/kuronekologo.jpg" alt="Kuro Neko Logo" class="logo-img" />
+            </a>
+        </div>
+        <nav class="nav" aria-label="Menú principal">
+            <a href="#videos">Videos</a>
+            
+            <a href="#siguenos">Síguenos</a>
+        </nav>
+    </header>
+
+    <a href="index.html" class="back-to-home" aria-label="Volver al inicio">
+        <i class="fas fa-times"></i>
+    </a>
+
+    <main>
+        <!-- Sección introducción -->
+        <section id="kuro-neko-tv" class="content-box" aria-label="Kuro Neko TV">
+            <h1 class="section-title">Kuro Neko TV: conoce nuestro trabajo desde dentro</h1>
+            <p>Más allá de las fotos terminadas, queremos que veas cómo trabajamos en el día a día en nuestro estudio de <a class="address-link" href="https://www.google.com/maps/search/?api=1&query=Prat+15+San+Felipe" target="_blank" rel="noopener">Prat 15, San Felipe</a>. En esta sección reunimos registros de sesiones, procesos de cover up, perforaciones con titanio, medidas de bioseguridad y consejos prácticos para antes y después de tu cita.</p>
+        </section>
+
+        <!-- Sección videos -->
+        <section id="videos" class="content-box no-lift" aria-label="Videos de Kuro Neko TV">
+            <h2 class="section-title">Videos</h2>
+
+            <div class="filter-bar" id="filterBar" role="group" aria-label="Filtrar videos por categoría">
+                <button type="button" class="filter-chip active" data-filter="todos" aria-pressed="true">Todos</button>
+                <button type="button" class="filter-chip" data-filter="sesiones" aria-pressed="false">Sesiones</button>
+                <button type="button" class="filter-chip" data-filter="cover-up" aria-pressed="false">Cover up</button>
+                <button type="button" class="filter-chip" data-filter="piercing" aria-pressed="false">Perforaciones con titanio</button>
+                <button type="button" class="filter-chip" data-filter="bioseguridad" aria-pressed="false">Bioseguridad</button>
+                <button type="button" class="filter-chip" data-filter="consejos" aria-pressed="false">Consejos antes y después</button>
+            </div>
+
+            <div class="video-grid" id="videoGrid">
+                <!--
+                    CÓMO AGREGAR UN VIDEO: copia el bloque de ejemplo (sin las marcas de comentario)
+                    dentro de este contenedor, uno por video. Cada video es un <article class="video-card">.
+
+                    data-category (obligatorio): sesiones | cover-up | piercing | bioseguridad | consejos
+                    Fuente del video (una de las dos):
+                      data-youtube="ID"                      las 11 letras y números del enlace de YouTube
+                                                             (youtube.com/watch?v=ID  o  youtube.com/shorts/ID)
+                      data-video="video/archivo.mp4"         video propio (.mp4 o .webm)
+                      data-poster="img/miniatura.jpg"        miniatura (recomendada para videos propios)
+                    data-format="vertical"                   solo para Shorts o Reels
+                    data-date="2026-11-28"                   fecha de publicación (opcional; ayuda a que
+                                                             Google entienda y muestre el video)
+
+                    EJEMPLO:
+                    <article class="video-card" data-category="cover-up" data-youtube="XXXXXXXXXXX" data-date="2026-11-28">
+                        <h3>Título del video</h3>
+                        <p>Descripción breve de lo que se ve en el video.</p>
+                    </article>
+                -->
+            </div>
+
+            <p class="video-empty" id="videoEmpty" hidden></p>
+
+            <noscript>
+                <p>Para ver los videos de esta página necesitas activar JavaScript. También puedes ver nuestro trabajo en Instagram y TikTok.</p>
+            </noscript>
+        </section>  
+
+        <!-- Sección redes -->
+        <section id="siguenos" class="content-box cta-box" aria-label="Síguenos para ver más registros">
+            <h2 class="section-title">Síguenos</h2>
+            <p>Más registros del día a día en nuestras redes:</p>
+            <a id="btnYoutube" href="#" class="btn" target="_blank" rel="noopener" hidden>
+                <i class="fab fa-youtube"></i> Ver canal en YouTube
+            </a>
+            <a href="https://www.instagram.com/kuro.neko.tattoo/" class="btn" target="_blank" rel="noopener">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+            <a href="https://www.tiktok.com/@kuro.neko.tattoo" class="btn btn-outline" target="_blank" rel="noopener">
+                <i class="fab fa-tiktok"></i> TikTok
+            </a>
+        </section>
+    </main>
+
+    <!-- ===== REPRODUCTOR (ventana modal) ===== -->
+    <dialog id="videoModal" class="video-modal" aria-label="Reproductor de video">
+        <div class="video-modal-inner" data-format="horizontal">
+            <button type="button" class="video-close" aria-label="Cerrar video"><i class="fas fa-times"></i></button>
+            <div class="video-stage"></div>
+            <p class="video-caption"></p>
+        </div>
+    </dialog>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Prat 15, San Felipe, Chile</p>
+                    <p><i class="fas fa-phone"></i> +56 9 5416 5536</p>
+                    <p><i class="fas fa-envelope"></i> kuro.neko.tattoo.estudio@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horario</h3>
+                    <p>Lunes a Viernes: 10:00 - 19:00</p>
+                    <p>Sábados: 10:00 - 17:00</p>
+                    <p>Domingos: casos específicos, previa consulta</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Síguenos</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/kuro.neko.tattoo/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://api.whatsapp.com/send/?phone=56954165536&text=Hola%20Kuro%20Neko%20Tattoo%20y%20Piercing%20quiero%20más%20información%20sobre%20tus%20servicios&type=phone_number&app_absent=0" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.tiktok.com/@kuro.neko.tattoo" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>
+                    © 2025 Kuro Neko Tattoo & Piercing. Todos los derechos reservados
+                    <a href="https://github.com/sseketuDev" target="_blank">sseketu</a> y
+                    <a href="https://github.com/Hasse-coder22" target="_blank">Hassecoder22</a>.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <div class="whatsapp-float" id="whatsappFloat">
+        <a href="https://api.whatsapp.com/send/?phone=56954165536&text=Hola%20Kuro%20Neko%20Tattoo%20y%20Piercing%20quiero%20más%20información%20sobre%20tus%20servicios&type=phone_number&app_absent=0" target="_blank" aria-label="Contactar por WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+    <div class="whatsapp-tooltip" id="whatsappTooltip">¡Contáctanos por WhatsApp!</div>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="KuroNekoTV.js" defer></script>
+    <script>
+        // Scroll suave para los enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    window.scrollTo({ top: targetElement.offsetTop - 80, behavior: 'auto' });
+                }
+            });
+        });
+
+        // Mostrar/ocultar botón de volver arriba
+        const backToTop = document.querySelector('.back-to-top');
+        window.addEventListener('scroll', () => {
+            backToTop.style.display = window.scrollY > 300 ? 'flex' : 'none';
+        });
+
+        // Resaltar enlace según sección visible
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav a');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                if (window.pageYOffset >= section.offsetTop - section.offsetHeight / 3) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
+            });
+        });
+
+        // Tooltip de WhatsApp en dispositivos táctiles
+        const whatsappFloat = document.getElementById('whatsappFloat');
+        const whatsappTooltip = document.getElementById('whatsappTooltip');
+        let tooltipTimeout;
+
+        whatsappFloat.addEventListener('touchstart', () => {
+            clearTimeout(tooltipTimeout);
+            whatsappTooltip.style.opacity = '1';
+            whatsappTooltip.style.visibility = 'visible';
+            whatsappTooltip.style.transform = 'translateY(0)';
+        });
+
+        whatsappFloat.addEventListener('touchend', () => {
+            tooltipTimeout = setTimeout(() => {
+                whatsappTooltip.style.opacity = '0';
+                whatsappTooltip.style.visibility = 'hidden';
+                whatsappTooltip.style.transform = 'translateY(10px)';
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
