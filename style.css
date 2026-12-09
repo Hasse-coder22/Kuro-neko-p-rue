@@ -109,13 +109,12 @@ kbd {
 /* ===== HEADER ===== */
 .site-header {
     position: fixed; top: 0; width: 100%; z-index: 1000;
-    background: rgba(0, 0, 0, .92);
-    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    background: #000;
     border-bottom: 1px solid transparent;
     transition: background .3s ease, border-color .3s ease, box-shadow .3s ease;
 }
 .site-header.scrolled {
-    background: rgba(0, 0, 0, .8);
+    background: #000;
     border-bottom-color: var(--borde);
     box-shadow: 0 8px 30px rgba(0, 0, 0, .6);
 }
